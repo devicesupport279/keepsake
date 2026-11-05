@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" viewBox="0 0 816 1056">
+  <!-- ===== PAGE ===== -->
+  <rect x="0" y="0" width="816" height="1056" fill="#f5f0e8"/>
+
+  <!-- ===== HEADER BAND (hunter green) ===== -->
+  <rect x="0" y="0" width="816" height="140" fill="#2d5a3d"/>
+  <!-- Logo placeholder: DELETE this rect, then File > Import your tower SVG -->
+  <rect x="72" y="22" width="96" height="96" fill="none" stroke="#b38b5a"
+        stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="120" y="74" font-family="EB Garamond" font-size="10"
+        fill="#b38b5a" text-anchor="middle">LOGO HERE</text>
+  <text x="196" y="66" font-family="EB Garamond" font-size="42"
+        fill="#f5f0e8" letter-spacing="5">KEEPSAKE</text>
+  <text x="199" y="92" font-family="EB Garamond" font-size="15"
+        fill="#b38b5a" letter-spacing="7">STORAGE PARTNERS</text>
+  <text x="199" y="118" font-family="EB Garamond" font-style="italic"
+        font-size="14" fill="#f5f0e8">Serious buyers. Honest terms. Fast closes.</text>
+
+  <!-- ===== WHO WE ARE ===== -->
+  <text x="72" y="188" font-family="EB Garamond" font-weight="bold"
+        font-size="13" fill="#2d5a3d" letter-spacing="3">WHO WE ARE</text>
+  <text x="72" y="214" font-family="EB Garamond" font-size="14" fill="#1c1c1c">Family- &amp; veteran-owned self-storage buyer. Southeast US. We structure deals</text>
+  <text x="72" y="234" font-family="EB Garamond" font-size="14" fill="#1c1c1c">around what owners need — retiring, burned out, inheriting, or simply done.</text>
+
+  <!-- ===== BUY BOX ===== -->
+  <text x="72" y="286" font-family="EB Garamond" font-weight="bold"
+        font-size="13" fill="#2d5a3d" letter-spacing="3">BUY BOX</text>
+  <circle cx="80" cy="307" r="3" fill="#b38b5a"/>
+  <text x="94" y="312" font-family="EB Garamond" font-size="14" fill="#1c1c1c">Self-storage · GA · FL · AL · TN · SC · NC</text>
+  <circle cx="80" cy="335" r="3" fill="#b38b5a"/>
+  <text x="94" y="340" font-family="EB Garamond" font-size="14" fill="#1c1c1c">150+ units · $1M–$10M purchase price</text>
+  <circle cx="80" cy="363" r="3" fill="#b38b5a"/>
+  <text x="94" y="368" font-family="EB Garamond" font-size="14" fill="#1c1c1c">Stabilized or value-add · single site or small portfolio</text>
+
+  <!-- ===== PROCESS TIMELINE (make this BIG) ===== -->
+  <text x="72" y="424" font-family="EB Garamond" font-weight="bold"
+        font-size="13" fill="#2d5a3d" letter-spacing="3">OUR PROCESS</text>
+  <line x1="72" y1="492" x2="744" y2="492" stroke="#b38b5a" stroke-width="3"/>
+  <circle cx="150" cy="492" r="12" fill="#2d5a3d"/>
+  <circle cx="408" cy="492" r="12" fill="#2d5a3d"/>
+  <circle cx="666" cy="492" r="12" fill="#b38b5a"/>
+  <text x="150" y="458" font-family="EB Garamond" font-weight="bold"
+        font-size="18" fill="#1c1c1c" text-anchor="middle">48 HOURS</text>
+  <text x="150" y="478" font-family="EB Garamond" font-size="13"
+        fill="#1c1c1c" text-anchor="middle">LOI delivered</text>
+  <text x="408" y="458" font-family="EB Garamond" font-weight="bold"
+        font-size="18" fill="#1c1c1c" text-anchor="middle">2 WEEKS</text>
+  <text x="408" y="478" font-family="EB Garamond" font-size="13"
+        fill="#1c1c1c" text-anchor="middle">PSA signed</text>
+  <text x="666" y="458" font-family="EB Garamond" font-weight="bold"
+        font-size="18" fill="#1c1c1c" text-anchor="middle">CLOSE</text>
+  <text x="666" y="478" font-family="EB Garamond" font-size="13"
+        fill="#1c1c1c" text-anchor="middle">No lender drag</text>
+  <text x="150" y="524" font-family="EB Garamond" font-size="12"
+        fill="#1c1c1c" text-anchor="middle">Call received</text>
+  <text x="408" y="524" font-family="EB Garamond" font-size="12"
+        fill="#1c1c1c" text-anchor="middle">Under contract</text>
+  <text x="666" y="524" font-family="EB Garamond" font-size="12"
+        fill="#1c1c1c" text-anchor="middle">Keys in hand</text>
+
+  <!-- ===== WHY BROKERS ===== -->
+  <text x="72" y="578" font-family="EB Garamond" font-weight="bold"
+        font-size="13" fill="#2d5a3d" letter-spacing="3">WHY BROKERS WORK WITH US</text>
+  <circle cx="80" cy="599" r="3" fill="#b38b5a"/>
+  <text x="94" y="604" font-family="EB Garamond" font-size="14" fill="#1c1c1c">Yes or a clear no in 72 hours — with feedback you can relay</text>
+  <circle cx="80" cy="627" r="3" fill="#b38b5a"/>
+  <text x="94" y="632" font-family="EB Garamond" font-size="14" fill="#1c1c1c">No re-trades once inspection begins · we close what we sign</text>
+  <circle cx="80" cy="655" r="3" fill="#b38b5a"/>
+  <text x="94" y="660" font-family="EB Garamond" font-size="14" fill="#1c1c1c">Co-broke friendly · your commission is never in play</text>
+  <circle cx="80" cy="683" r="3" fill="#b38b5a"/>
+  <text x="94" y="688" font-family="EB Garamond" font-size="14" fill="#1c1c1c">Partners &amp; entities disclosed at PSA — never at closing</text>
+
+  <!-- ===== CONTACT (left) ===== -->
+  <text x="72" y="750" font-family="EB Garamond" font-weight="bold"
+        font-size="13" fill="#2d5a3d" letter-spacing="3">DIRECT LINE</text>
+  <text x="72" y="778" font-family="EB Garamond" font-size="17" fill="#1c1c1c">828-215-0266</text>
+  <text x="72" y="804" font-family="EB Garamond" font-size="14" fill="#1c1c1c">Refael@KeepsakeStoragePartners.com</text>
+  <text x="72" y="830" font-family="EB Garamond" font-style="italic"
+        font-size="13" fill="#1c1c1c">Text is fine. We answer same-day.</text>
+
+  <!-- ===== BUSINESS CARD ZONE (4in x 2.75in, bottom right) ===== -->
+  <rect x="360" y="686" width="384" height="264" fill="none" stroke="#b38b5a"
+        stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="552" y="810" font-family="EB Garamond" font-size="11"
+        fill="#b38b5a" text-anchor="middle">BUSINESS CARD — 4&quot; × 2.75&quot;</text>
+
+  <!-- ===== FOOTER BAND ===== -->
+  <rect x="0" y="1016" width="816" height="40" fill="#2d5a3d"/>
+  <text x="408" y="1041" font-family="EB Garamond" font-size="12"
+        fill="#f5f0e8" text-anchor="middle" letter-spacing="2">Serving the Southeast — GA · FL · AL · TN · SC · NC</text>
+</svg>

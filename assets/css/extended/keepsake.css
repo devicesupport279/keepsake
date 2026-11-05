@@ -1,0 +1,262 @@
+/* Keepsake Storage Partners — hunter green / cream / brass */
+
+@font-face {
+  font-family: 'EB Garamond';
+  src: url('/fonts/EBGaramond-Regular.ttf');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'EB Garamond';
+  src: url('/fonts/EBGaramond-SemiBold.ttf');
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* Page background */
+body {
+  background-color: #f5f0e8 !important;
+}
+
+/* Base text color — inherits into paragraphs, lists, divs.
+   No blanket div rule: it was force-painting text inside green bands. */
+body, p, li, div, span, td, th {
+  color: #1c1c1c !important;
+}
+
+/* Headings: hunter green */
+h1, h2, h3, h4, h5, h6 {
+  color: #2d5a3d !important;
+}
+
+/* Links: hunter green */
+a {
+  color: #2d5a3d !important;
+}
+
+/* Links on hover: brass */
+a:hover {
+  color: #b38b5a !important;
+}
+
+/* Navigation links */
+nav a, .menu a {
+  color: #1c1c1c !important;
+}
+nav a:hover, .menu a:hover {
+  color: #2d5a3d !important;
+}
+
+/* Links inside green bands: cream, brass on hover */
+.ks-hero a, .ks-footer a {
+  color: #f5f0e8 !important;
+}
+.ks-hero a:hover, .ks-footer a:hover {
+  color: #b38b5a !important;
+}
+
+/* Hide the small date/meta line under titles */
+.post-meta {
+  display: none !important;
+}
+
+/* Question-answer formatting */
+blockquote {
+  border-left: 4px solid #b38b5a !important;
+  color: #1c1c1c !important;
+  background-color: transparent !important;
+  padding: 0.75rem 0 0.75rem 1.5rem !important;
+  margin: 1rem 0 !important;
+  font-style: italic;
+}
+blockquote p:first-child {
+  margin-top: 0;
+}
+.ks-qa-answer {
+  margin-bottom: 1.75rem;
+  padding-left: 0;
+}
+.ks-qa-answer strong {
+  display: block;
+  color: #2d5a3d;
+  margin-bottom: 0.25rem;
+}
+
+/* Header/nav bar background */
+header {
+  background-color: #f5f0e8 !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Lora', Georgia, serif;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+.hero-banner {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+  margin-bottom: 2rem;
+}
+
+.post-title {
+  font-size: 2.8rem;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  font-size: 2.6rem !important;
+  line-height: 1.2 !important;
+  letter-spacing: -0.01em !important;
+  margin-bottom: 1.5rem !important;
+}
+
+/* Make the header logo taller */
+.header .logo img {
+  height: 60px !important;
+  width: auto !important;
+}
+
+/* Site title in the header */
+.logo a, .site-title, header .logo a {
+  font-family: 'EB Garamond', Georgia, serif !important;
+  font-size: 1.6rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.03em !important;
+  color: #2d5a3d !important;
+}
+
+/* --- Broker page one-pager layout --- */
+
+.ks-hero {
+  background-color: #2d5a3d;
+  color: #f5f0e8;
+  padding: 1.5rem 2rem;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+.ks-hero-icon { height: 60px; width: auto; }
+.ks-hero-title {
+  color: #f5f0e8 !important;
+  font-size: 1.8rem !important;
+  margin: 0 !important;
+}
+.ks-hero-sub {
+  color: #f5f0e8 !important;
+  margin: 0.25rem 0 0;
+}
+
+.ks-list { list-style: none; padding-left: 0; }
+.ks-list li {
+  padding-left: 1.4rem;
+  position: relative;
+  margin-bottom: 0.5rem;
+}
+.ks-list li::before {
+  content: "";
+  position: absolute;
+  left: 0.2rem;
+  top: 0.55rem;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #2d5a3d;
+}
+
+.ks-timeline {
+  display: flex;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  border-top: 2px solid #2d5a3d;
+  padding-top: 1.25rem;
+}
+.ks-timeline-item {
+  flex: 1;
+  position: relative;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.ks-dot {
+  position: absolute;
+  top: -1.75rem;
+  left: 0;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background-color: #2d5a3d;
+  border: 2px solid #b38b5a;
+}
+
+.ks-columns {
+  display: flex;
+  gap: 2.5rem;
+}
+.ks-columns > div {
+  flex: 1;
+  line-height: 1.7;
+}
+
+/* FAQ: bold question, indented answer */
+.ks-faq .ks-q {
+  margin-bottom: 0.25rem;
+  color: #2d5a3d !important;
+}
+.ks-faq .ks-a {
+  margin-left: 2rem;
+  margin-bottom: 1.75rem;
+  padding-left: 1rem;
+  border-left: 2px solid #b38b5a;
+}
+
+.ks-footer {
+  background-color: #2d5a3d;
+  color: #f5f0e8 !important;
+  display: flex;
+  gap: 2.5rem;
+  padding: 1.5rem 2rem;
+  border-radius: 6px;
+  margin-top: 2.5rem;
+}
+.ks-footer > div { flex: 1; }
+.ks-footer div, .ks-footer div * {
+  color: #f5f0e8 !important;
+}
+
+/* Widen the content column so long text doesn't wrap */
+main.main, .main .post, .main article, .post-content {
+  max-width: 960px !important;
+}
+
+/* Dual-path buttons in green bands */
+.ks-btn {
+  flex: 1;
+  display: block;
+  text-align: center;
+  padding: 1.1rem 1.5rem;
+  border: 2px solid #f5f0e8;
+  border-radius: 6px;
+  color: #f5f0e8 !important;
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 1.15rem;
+  text-decoration: none !important;
+}
+.ks-btn span {
+  font-size: 0.9rem;
+  color: #b38b5a !important;
+}
+.ks-btn:hover {
+  background-color: #f5f0e8;
+  color: #2d5a3d !important;
+}
+.ks-btn:hover span {
+  color: #2d5a3d !important;
+}

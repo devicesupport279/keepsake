@@ -1,0 +1,57 @@
+KEEPSAKE STORAGE PARTNERS — Broker One-Pager · LOCKED COPY
+Version 1.0 — October 16, 2026. Locked for typesetting.
+
+Header KEEPSAKE STORAGE PARTNERS Serious buyers. Honest terms. Fast closes.
+
+WHO WE ARE Family- & veteran-owned self-storage buyer. Southeast US. We structure deals around what owners need — retiring, burned out, inheriting, or simply done.
+
+BUY BOX
+
+Self-storage · GA · FL · AL · TN · SC · NC
+150+ units · $1M–$10M purchase price
+Stabilized or value-add · single site or small portfolio
+OUR PROCESS 48 HOURS — LOI delivered · Call received 2 WEEKS — PSA signed · Under contract CLOSE — No lender drag · Keys in hand
+
+WHY BROKERS WORK WITH US
+
+Yes or a clear no in 72 hours — with feedback you can relay
+No re-trades once inspection begins · we close what we sign
+Co-broke friendly · your commission is never in play
+Partners & entities disclosed at PSA — never at closing
+DIRECT LINE 828-215-0266 Refael@KeepsakeStoragePartners.com Text is fine. We answer same-day.
+
+Footer Serving the Southeast — GA · FL · AL · TN · SC · NC
+
+Notes on what's locked and why:
+
+The timeline caption structure (big label on top, action beneath, stage name below the line) is part of the lock — if you reword one layer, re-check the other two so they stay parallel. "No lender drag" is deliberately blunt; softer phrasing like "no financing contingency" tested weaker in your earlier drafts, and the broker register tolerates bluntness.
+
+What's intentionally absent: any tenure language, facility photos, and the "how we structure" section — all per prior decisions. If you ever want structure options back on this sheet, the approved language lives in the website FAQ (side-by-side cash vs. seller-financed scenarios), so it can be added without re-writing from scratch.
+
+Word count: 96 — glanceable in one pass, which was the whole point.
+
+One small thing before this goes to the shop: proof the email address character by character against your actual address — Refael@KeepsakeStoragePartners.com is what's in the website file, but I can't verify capitalization or spelling variants against reality. Same for the phone number. That's a you-check, not a me-check.
+
+This copy block plus the SVG plus your logo vectors is now the complete handoff package for the print shop. Anything else before it ships?
+
+
+
+Instructions for the inkscape.
+
+A few notes on working with it:
+
+Setting up fonts first. Install EB Garamond on your machine before opening the file (download from Google Fonts and double-click the .ttf files to install, or drop them in your fonts folder). Otherwise Inkscape silently substitutes and your line breaks will shift.
+
+Replacing the logo. Delete the dashed placeholder in the header, then File → Import your tower SVG from ~/Keepsake/brand/vectors/, resize to about 96px tall, and position at roughly x=72, y=22. Holding Ctrl while scaling keeps proportions.
+
+Editing text. Double-click any text with the Text tool (the A icon, or press F8). All the copy is already placed — tighten wording if lines look loose, but the layout assumes these lengths.
+
+The timeline is meant to dominate. I sized it as the biggest element (18pt bold labels, 12pt dots, 3px line). If anything else competes with it on the printed proof, shrink that instead.
+
+The card zone is drawn as a dashed guide only — it won't print as-is. When you hand the final PDF to the print shop, keep it in as a reference layer (put it on its own Inkscape layer and hide it before export) and tell them verbally where you want the die-cut slits or glue dot.
+
+Exporting for print. File → Save a Copy → PDF, and in the dialog under "PDF Options," make sure "Convert text to paths" is checked — that embeds your typography so the shop's machines render it identically even without EB Garamond installed.
+
+Bleed caveat: this file is flat 8.5×11 with the green bands ending exactly at the page edge, which means a hairline of white paper may show if their cutting is even slightly off. Once the layout is locked, ask the print shop whether they want bleed — if yes, do File → Document Properties → Resize to 8.75×11.25 and stretch the green rects 0.125" beyond the page on each side. Five-minute fix, but no point doing it before you know their requirements.
+
+Start there and tweak — and if you hit anything confusing in Inkscape (text anchoring and letter-spacing behave oddly sometimes), tell me what you're seeing and I'll troubleshoot.

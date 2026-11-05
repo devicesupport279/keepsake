@@ -1,0 +1,54 @@
+baseURL: "https://keepsakestoragepartners.com/"
+title: "Keepsake Storage Partners"
+theme: "PaperMod"
+
+paginate: 10
+
+menus:
+  main:
+    - name: Home
+      url: /
+      weight: 1
+    - name: For Sellers
+      url: /sellers/
+      weight: 2
+    - name: For Brokers
+      url: /brokers/
+      weight: 3
+    - name: About
+      url: /about/
+      weight: 4
+    - name: Contact
+      url: /contact/
+      weight: 5
+
+params:
+  env: production
+  title: "Keepsake Storage Partners"
+  description: "Family- and veteran-owned self-storage acquisitions in the Southeast"
+  keywords: ["self-storage", "acquisitions", "seller financing", "Southeast"]
+  author: "Keepsake Storage Partners"
+  ShowReadingTime: false
+  ShowShareButtons: false
+  ShowPostNavButtons: false
+  ShowBreadcrumbs: false
+  ShowCodeCopyButtons: false
+  ShowToc: false
+  mode: light
+  customCSS:
+    - 'assets/css/custom.css'
+  label:
+    icon: "/icons/LOGO 1 ICON GREEN TRANSPARENT.png"
+    iconHeight: 60
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+languages:
+  en:
+    languageName: "English"
+    weight: 1
+    locale: "en-US"   # <-- instead of LanguageCode
+    direction: "ltr"   # <-- instead of LanguageDirection
