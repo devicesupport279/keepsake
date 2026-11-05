@@ -7,13 +7,14 @@ title: "Contact"
 Every deal we do starts with a conversation, not a
 letter of intent. Call, text, or write — whichever is easiest.
 
-**[Your Name]**, [Title]
+**Refael Claypole**
+Owner & Acquisitions
 
-📞 **[Phone — make this big and tappable on mobile]**
+📞 **(706) 954-1087**
 
-✉️ **[firstname]@keepsakestoragepartners.com**
+✉️ **Refael@keepsakestoragepartners.com**
 
-📍 Serving the Southeast from [City, State]
+📍 Serving the Southeast from Atlanta, GA
 
 *We respond same-day, every day.*
 
