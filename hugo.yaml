@@ -23,6 +23,7 @@ menus:
       weight: 5
 
 params:
+  hideFooter: true
   env: production
   title: "Keepsake Storage Partners"
   description: "Family- and veteran-owned self-storage acquisitions in the Southeast"
@@ -52,3 +53,4 @@ languages:
     weight: 1
     locale: "en-US"   # <-- instead of LanguageCode
     direction: "ltr"   # <-- instead of LanguageDirection
+

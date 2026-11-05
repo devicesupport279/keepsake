@@ -2,18 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:36973/brokers/</loc>
+    <loc>http://localhost:44843/brokers/</loc>
   </url><url>
-    <loc>http://localhost:36973/about/</loc>
+    <loc>http://localhost:44843/about/</loc>
   </url><url>
-    <loc>http://localhost:36973/categories/</loc>
+    <loc>http://localhost:44843/categories/</loc>
   </url><url>
-    <loc>http://localhost:36973/contact/</loc>
+    <loc>http://localhost:44843/contact/</loc>
   </url><url>
-    <loc>http://localhost:36973/sellers/</loc>
+    <loc>http://localhost:44843/sellers/</loc>
   </url><url>
-    <loc>http://localhost:36973/tags/</loc>
+    <loc>http://localhost:44843/tags/</loc>
   </url><url>
-    <loc>http://localhost:36973/</loc>
+    <loc>http://localhost:44843/</loc>
   </url>
 </urlset>

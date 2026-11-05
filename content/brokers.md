@@ -104,7 +104,7 @@ no surprises at the closing table.
 
 <div class="ks-footer">
   <div><strong>Direct line</strong><br>
-  <a href="tel:+17069541087">**(706) 954-1087**</a> · <a href="mailto:Refael@KeepsakeStoragePartners.com">Refael@KeepsakeStoragePartners.com</a><br>
+  <a href="tel:+17069541087">(706) 954-1087</a> · <a href="mailto:Refael@KeepsakeStoragePartners.com">Refael@KeepsakeStoragePartners.com</a><br>
   <em>Text is fine. We answer or respond same-day.</em></div>
   <div>Serving the Southeast<br>GA · FL · AL · TN · SC · NC</div>
 </div>
