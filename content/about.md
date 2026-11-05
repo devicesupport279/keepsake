@@ -8,43 +8,35 @@ Keepsake Storage Partners is a **family- and veteran-owned**
 acquisition and operating company focused on self-storage
 across the Southeast.
 
-We started this company with a simple conviction: the people
-behind small storage businesses deserve a buyer who treats
-them — and what they built — with honesty, speed, and respect.
+Our main goal with starting this company was to be a source of solutions to peoples' problems. We are here to make the world better in whatever way we can. And for us that happens most through relationships with people.
 
-**Our name is our promise.** A keepsake is something you keep
+**Our name is our emphasis.** A keepsake is something you keep
 because it matters. For us, the keepsakes are our values:
 honor, integrity, compassion, and kindness. Business is
-business, and money is money — but neither will ever steal
+business, and money is money — but neither will or should ever steal
 our values or tarnish our character. That's the standard we
-bring to every facility we buy, every tenant who rents in
-one, and every owner who trusts us with years of their life.
+bring to every facility we buy, to every tenant who rents with us, and every owner who trusts us with the years of their life's work.
 
-We know storage: how to run it, how to fix it, how to fill it.
-And we do the work we sign, at the pace we promise.
-
-**Our tenants are our values:** honor, integrity, compassion,
-and kindness. *Tenant* is a storage joke — but we mean it both
-ways.
+We know storage because we know people.
+And when we say we are going to do something, we do it.
 
 ## The team
 
-**[Your Name] — [Title]**
-[1–2 sentences: military service background, family, what drew
-you to storage]
+**Refael - Owner and Acquisitions**
+Motivation and enthusiasm in buckets, but a passion for people is his strength.
 
-**[Spouse/Partner Name] — [Title]**
-[1–2 sentences if applicable]
+**Shoshana - Manager and Finance**
+Her creativity and optimism is unmatched. She can lighten the mood of any room.
 
-**[Any additional team or family involvement]**
+**Baby Giddy - Networking and Inspiration**
+No one can bring smiles and joy like this little guy!
 
-We live in [City, State] with [brief family detail]. When we're
-not visiting facilities, you'll find us [genuine human detail —
-camping, at synagogue, coaching Little League, whatever's true].
+We live in Atlanta, GA. When we're
+not visiting facilities, you'll find us exploring Atlanta, enjoying the outdoors, or trying to learn how to best set our kids up for success.
 
 ---
 
 *Interested in selling, or just want to talk? Reach out —
-every conversation starts with a hello, not a letter of intent.*
+every transaction starts with a caonversation, not a letter of intent.*
 
 

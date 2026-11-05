@@ -10,17 +10,11 @@ If you're reading this, chances are there's a storage facility
 in your life — one you built over years, or inherited, or ended
 up responsible for. The early mornings. Tenant calls on weekends.
 Late payments, broken gates, hail damage, the occasional lien
-sale. Small storage has a thousand moving parts, and somebody's
-kept them all turning. Maybe that somebody is you. Or maybe you
-never wanted it to be.
+sale. Self storage has a thousand moving parts, and somebody's
+kept them all turning. Maybe that somebody is you. Maybe not even by on purpose.
 
 Whatever brought you here — retirement, exhaustion, inheritance,
-or simply wanting your capital somewhere else — you're probably
-weighing the same thing: this isn't just an asset. It's years of
-life. Handing that over to someone who sees a line item instead
-is a hard thing to even think about.
-
-We understand that. And we built our company around it.
+or simply wanting your capital in a different project, you are probably tired of a market or buyers that don't value you what you have to the extent that you do. As is common in life, there are always nuances to every person's situation that that can become obstacles to them reaching their goals in life. We are here with the care, patience, and respect to understand what these are and find the best solution to help you reach your goals.
 
 **What we hear from owners:**
 
@@ -48,13 +42,11 @@ pour into it.** Better systems, better maintenance, better curb
 appeal, better online presence. The years you put in deserve
 that — and so do the tenants who store their keepsakes there.
 
-We're not in a hurry. If you're not ready to sell today, that's
-fine — we'd still like to know you, so that when that day comes,
-you already know exactly who to call.
+We move fast but we are not in a hurry. If you are ready to sell today, then so are we. If that time may be many years away, that works too. We would still love to have a conversation to connect and hear your story. We're not the right buyers for everyone, but we would love to see if we are for you!
 
 Warmly,
 
 **Refael Claypole**<br>
-Owner · 828-215-0266
+Owner & Acquisitions · <a href="tel:+17069541087">**(706) 954-1087**</a>
 
-*Honor. Integrity. Compassion. Kindness. Those are our tenants.*
+*Honor. Integrity. Compassion. Kindness. Values are our Keepsakes*

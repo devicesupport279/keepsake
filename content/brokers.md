@@ -17,8 +17,8 @@ title: ""
 We buy self-storage across the Southeast, and we work to make the
 broker relationship the easiest part of the deal.
 
-Many of our best sellers weren't shopping — life happened, and they
-needed a call answered fast by someone who could actually close.
+We understand that many sellers aren't eager to sell until they are. Life happens and they
+need a call answered fast by someone who could actually close.
 We keep our box flexible enough to meet motivated owners wherever
 they are.
 
@@ -43,7 +43,7 @@ before you decide it doesn't fit anyone.
   </div>
   <div class="ks-timeline-item">
     <span class="ks-dot"></span>
-    <strong>Under contract</strong><br>PSA within 2 weeks
+    <strong>Under contract</strong><br>PSA within 1 weeks
   </div>
   <div class="ks-timeline-item">
     <span class="ks-dot"></span>
@@ -80,12 +80,7 @@ no surprises at the closing table.
     your seller.
   </div>
   <div>
-    <strong>Reliability.</strong> We don't renegotiate after the
-    inspection period begins. We close what we sign. And we're
-    straight about structure — if a deal involves a related
-    entity or a partner, you'll hear it from us at the PSAA
-    stage, never discover it at closing. Your commission is
-    never in play.
+    <strong>Reliability.</strong> A man is only as good as his word. We do what we say while communicating every step of the way. We are honest about what we know and don't know, and ask questions when needed.
   </div>
 </div>
 
@@ -109,7 +104,7 @@ no surprises at the closing table.
 
 <div class="ks-footer">
   <div><strong>Direct line</strong><br>
-  828-215-0266 · <a href="mailto:Refael@KeepsakeStoragePartners.com">Refael@KeepsakeStoragePartners.com</a><br>
-  <em>Text is fine. We answer same-day.</em></div>
+  <a href="tel:+17069541087">**(706) 954-1087**</a> · <a href="mailto:Refael@KeepsakeStoragePartners.com">Refael@KeepsakeStoragePartners.com</a><br>
+  <em>Text is fine. We answer or respond same-day.</em></div>
   <div>Serving the Southeast<br>GA · FL · AL · TN · SC · NC</div>
 </div>
