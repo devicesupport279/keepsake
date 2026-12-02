@@ -83,7 +83,8 @@ no surprises at the closing table.
     <strong>Reliability.</strong> A man is only as good as his word. We do what we say while communicating every step of the way. We are honest about what we know and don't know, and ask questions when needed.
   </div>
 </div>
-Partners and Support: We are an active member of the **StorageLife** community with ample partners, mentors and coaches with over $100M of storage assets owned and operating.
+
+We are an active member of the **StorageLife** community with ample partners, mentors and coaches with over $100M of storage assets owned and operating. Storage is a team sport and core to how our business operates.
 
 ## Frequently asked
 
