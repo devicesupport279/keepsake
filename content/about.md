@@ -1,8 +1,6 @@
 ---
-title: "About"
+title: "About Keepsake"
 ---
-
-# About Keepsake
 
 Keepsake Storage Partners is a **family- and veteran-owned**
 acquisition and operating company focused on self-storage
@@ -10,7 +8,7 @@ across the Southeast.
 
 Our main goal with starting this company was to be a source of solutions to peoples' problems. We are here to make the world better in whatever way we can. And for us that happens most through relationships with people.
 
-**Our name is our emphasis.** A keepsake is something you keep
+**Our name is our reminder.** A keepsake is something you keep
 because it matters. For us, the keepsakes are our values:
 honor, integrity, compassion, and kindness. Business is
 business, and money is money — but neither will or should ever steal
