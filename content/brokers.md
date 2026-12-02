@@ -84,7 +84,7 @@ no surprises at the closing table.
   </div>
 </div>
 
-We are an active member of the **StorageLife** community with ample partners, mentors and coaches with over $100M of storage assets owned and operating. Storage is a team sport and core to how our business operates.
+<br>We are an active member of the **StorageLife** community with ample partners, mentors and coaches with over $100M of storage assets owned and operating. Storage is a team sport and core to how our business operates.
 
 ## Frequently asked
 
