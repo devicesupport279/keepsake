@@ -35,6 +35,6 @@ not visiting facilities, you'll find us exploring Atlanta, enjoying the outdoors
 ---
 
 *Interested in selling, or just want to talk? Reach out —
-every transaction starts with a caonversation, not a letter of intent.*
+every transaction starts with a conversation, not a letter of intent.*
 
 
