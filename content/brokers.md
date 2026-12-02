@@ -26,8 +26,9 @@ they are.
 
 <ul class="ks-list">
   <li>Self-storage facilities in GA, FL, AL, TN, SC, NC</li>
-  <li>20-80k Sqft · $1M–$8M purchase price</li>
+  <li>20-60k Sqft · $1M–$8M purchase price</li>
   <li>Stabilized or value-add · single-site or small portfolio</li>
+  <li>Open to residence on site or mixed use/flex space</li>
 </ul>
 
 Outside the box but interesting? RV/boat storage conversions, facilities
