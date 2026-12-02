@@ -26,7 +26,7 @@ they are.
 
 <ul class="ks-list">
   <li>Self-storage facilities in GA, FL, AL, TN, SC, NC</li>
-  <li>150+ units · $1M–$10M purchase price</li>
+  <li>20-80k Sqft · $1M–$8M purchase price</li>
   <li>Stabilized or value-add · single-site or small portfolio</li>
 </ul>
 
@@ -39,11 +39,11 @@ before you decide it doesn't fit anyone.
 <div class="ks-timeline">
   <div class="ks-timeline-item">
     <span class="ks-dot"></span>
-    <strong>Call received</strong><br>LOI within 48 hours
+    <strong>Call received</strong><br>LOI within 24 hours
   </div>
   <div class="ks-timeline-item">
     <span class="ks-dot"></span>
-    <strong>Under contract</strong><br>PSA within 1 weeks
+    <strong>Under contract</strong><br>PSA within 7 days
   </div>
   <div class="ks-timeline-item">
     <span class="ks-dot"></span>
@@ -83,6 +83,7 @@ no surprises at the closing table.
     <strong>Reliability.</strong> A man is only as good as his word. We do what we say while communicating every step of the way. We are honest about what we know and don't know, and ask questions when needed.
   </div>
 </div>
+Partners and Support: We are an active member of the **StorageLife** community with ample partners, mentors and coaches with over $100M of storage assets owned and operating.
 
 ## Frequently asked
 
