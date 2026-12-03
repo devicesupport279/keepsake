@@ -75,7 +75,7 @@ no surprises at the closing table.
 
 <div class="ks-columns">
   <div>
-    <strong>Responsiveness.</strong> A yes or a clear no within 72
+    <strong>Responsiveness.</strong> A yes or a clear no within 24
     hours — with honest feedback either way. If we pass on your
     listing, you'll hear why in plain terms you can relay to
     your seller.
@@ -85,7 +85,7 @@ no surprises at the closing table.
   </div>
 </div>
 
-<br>We are an active member of the **StorageLife** community with ample partners, mentors and coaches with over $100M of storage assets owned and operating. Storage is a team sport and core to how our business operates.
+<br>We're an active member of the <a href="https://www.storagelife.com" target="_blank">StorageLife</a> community — partners, mentors, and coaches who own and operate over $100M in self-storage. Every deal we evaluate has that bench behind it. Storage is a team sport, and it's core to how we operate.<br>
 
 ## Frequently asked
 
