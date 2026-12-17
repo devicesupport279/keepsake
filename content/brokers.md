@@ -27,7 +27,7 @@ they are.
 <ul class="ks-list">
   <li>Self-storage facilities in GA, FL, AL, TN, SC, NC</li>
   <li>20-60k Sqft · $1M–$8M purchase price</li>
-  <li>Stabilized or value-add · single-site or small portfolio</li>
+  <li>Value-add through better operations or expansion · single-site or small portfolio</li>
   <li>Open to residence on site or mixed use/flex space</li>
 </ul>
 
@@ -40,7 +40,7 @@ before you decide it doesn't fit anyone.
 <div class="ks-timeline">
   <div class="ks-timeline-item">
     <span class="ks-dot"></span>
-    <strong>Call received</strong><br>LOI within 24 hours
+    <strong>Call received</strong><br>LOI within 48 hours
   </div>
   <div class="ks-timeline-item">
     <span class="ks-dot"></span>
@@ -76,7 +76,7 @@ no surprises at the closing table.
 <div class="ks-columns">
   <div>
     <strong>Responsiveness.</strong> A yes or a clear no within 24
-    hours — with honest feedback either way. If we pass on your
+    hours — with honest and constructive feedback either way. If we pass on your
     listing, you'll hear why in plain terms you can relay to
     your seller.
   </div>
@@ -85,7 +85,7 @@ no surprises at the closing table.
   </div>
 </div>
 
-<br>We're an active member of the <a href="https://www.storagelife.com" target="_blank">StorageLife</a> community — partners, mentors, and coaches who own and operate over $100M in self-storage. Every deal we evaluate has that bench behind it. Storage is a team sport, and it's core to how we operate.<br>
+<br>We are an active member of the **StorageLife** community with ample partners, mentors and coaches with over $100M of storage assets owned and operating. Storage is a team sport and core to how our business operates.
 
 ## Frequently asked
 
@@ -101,7 +101,7 @@ no surprises at the closing table.
 <p class="ks-a">Yes. Represented sellers are welcome; we respect the listing and the commission that comes with it.</p>
 
 <p class="ks-q"><strong>What if the seller isn't ready yet?</strong></p>
-<p class="ks-a">We stay warm. Many owners take a year or three from first conversation to signature — we keep in touch without pressure, and when they're ready, you're the one holding the relationship.</p>
+<p class="ks-a">We stay warm. Many owners take a year or even several from first conversation to signature — we keep in touch without pressure, and when they're ready, you're the one holding the relationship.</p>
 
 </div>
 
